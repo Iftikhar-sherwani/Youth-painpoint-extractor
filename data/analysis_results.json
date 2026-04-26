@@ -1,0 +1,246 @@
+{
+  "analyzed_at": "2026-04-27T00:13:59.315676",
+  "total_posts_analyzed": 433,
+  "total_pain_points_extracted": 48,
+  "focus_categories": [
+    "Education",
+    "Career"
+  ],
+  "scoring_weights": {
+    "frequency": 0.4,
+    "severity": 0.25,
+    "solvability": 0.2,
+    "willingness_to_pay": 0.15
+  },
+  "top_10": [
+    {
+      "problem_title": "Limited access to quality education",
+      "description": "Users in South Asia face challenges in accessing high-quality educational resources, often due to geographical or financial constraints.",
+      "category": "Education",
+      "affected_countries": [
+        "India",
+        "Pakistan",
+        "Bangladesh",
+        "Sri Lanka",
+        "Nepal"
+      ],
+      "frequency_score": 9,
+      "severity_score": 10,
+      "solvability_score": 8,
+      "willingness_to_pay": 8,
+      "example_quotes": [
+        "I'm an undergrad sophomore.",
+        "Need clear advice on choosing career path after mental breakdown"
+      ],
+      "potential_solution": "An online learning platform or educational app that provides access to high-quality educational resources, such as video lectures, interactive quizzes, and discussion forums.",
+      "market_opportunity": "High",
+      "target_users": "Students and young adults in South Asia",
+      "final_score": 8.9,
+      "rank": 1,
+      "monetization_model": "Freemium / Subscription"
+    },
+    {
+      "problem_title": "Preparing for job interviews",
+      "description": "Struggling to prepare for job interviews, especially for big tech companies.",
+      "category": "Career",
+      "affected_countries": [
+        "South Asia"
+      ],
+      "frequency_score": 9,
+      "severity_score": 8,
+      "solvability_score": 9,
+      "willingness_to_pay": 8,
+      "example_quotes": [
+        "How much should I ask for as a backend developer with ~3 years experience",
+        "Leetcode does not prepare you for interviews"
+      ],
+      "potential_solution": "A platform that provides interview preparation resources, such as practice questions and mock interviews.",
+      "market_opportunity": "High",
+      "target_users": "Job seekers in South Asia",
+      "final_score": 8.6,
+      "rank": 2,
+      "monetization_model": "Freemium / Subscription"
+    },
+    {
+      "problem_title": "Access to quality education",
+      "description": "Seeking access to quality education and resources for academic and professional development.",
+      "category": "Education",
+      "affected_countries": [
+        "Sri Lanka",
+        "Pakistan",
+        "Bangladesh"
+      ],
+      "frequency_score": 9,
+      "severity_score": 8,
+      "solvability_score": 9,
+      "willingness_to_pay": 8,
+      "example_quotes": [
+        "AAT srilanka Level 1 Classes – Need Guidance",
+        "Can I do A-Levels without O-Levels"
+      ],
+      "potential_solution": "An online educational platform that provides access to quality education and resources.",
+      "market_opportunity": "High",
+      "target_users": "Students and professionals in Sri Lanka, Pakistan, and Bangladesh",
+      "final_score": 8.6,
+      "rank": 3,
+      "monetization_model": "Freemium / Subscription"
+    },
+    {
+      "problem_title": "Career confusion",
+      "description": "Students and young professionals feel uncertain about their career paths and need guidance.",
+      "category": "Education & Career",
+      "affected_countries": [
+        "India",
+        "Bangladesh",
+        "Pakistan"
+      ],
+      "frequency_score": 9,
+      "severity_score": 8,
+      "solvability_score": 8,
+      "willingness_to_pay": 7,
+      "example_quotes": [
+        "I'm confused about what to do next with my life | I feel like I'm lost in my career"
+      ],
+      "potential_solution": "A career guidance platform that provides personalized recommendations and resources based on user's interests, skills, and goals.",
+      "market_opportunity": "High",
+      "target_users": "Students and young professionals in South Asia",
+      "final_score": 8.25,
+      "rank": 4,
+      "monetization_model": "Freemium / Subscription"
+    },
+    {
+      "problem_title": "Job search and career guidance",
+      "description": "Individuals seek guidance on job search, career paths, and professional development.",
+      "category": "Education & Career",
+      "affected_countries": [
+        "India",
+        "Bangladesh",
+        "Pakistan",
+        "Sri Lanka",
+        "Nepal"
+      ],
+      "frequency_score": 9,
+      "severity_score": 8,
+      "solvability_score": 8,
+      "willingness_to_pay": 7,
+      "example_quotes": [
+        "Should I sit in infosys DSE interview, for on campus placement? | I'm overpaid, underworked, and walking away."
+      ],
+      "potential_solution": "A career guidance and job search platform that provides resources, advice, and job listings.",
+      "market_opportunity": "High",
+      "target_users": "Students and young professionals in South Asia",
+      "final_score": 8.25,
+      "rank": 5,
+      "monetization_model": "Freemium / Subscription"
+    },
+    {
+      "problem_title": "Career Guidance and Advice",
+      "description": "Need for guidance and advice on career choices, job searching, and professional development.",
+      "category": "Education & Career",
+      "affected_countries": [
+        "India",
+        "South Asia (General)"
+      ],
+      "frequency_score": 10,
+      "severity_score": 7,
+      "solvability_score": 8,
+      "willingness_to_pay": 6,
+      "example_quotes": [
+        "Need Some Guidance and honest opinion",
+        "Career advice for a 18 year old failure please"
+      ],
+      "potential_solution": "A career guidance and mentorship platform",
+      "market_opportunity": "High",
+      "target_users": "Young professionals and students in South Asia",
+      "final_score": 8.25,
+      "rank": 6,
+      "monetization_model": "Freemium / Subscription"
+    },
+    {
+      "problem_title": "Unemployment and Job Search",
+      "description": "Difficulty in finding a job, especially after graduation or during economic downturns.",
+      "category": "Education & Career",
+      "affected_countries": [
+        "India",
+        "South Asia (General)"
+      ],
+      "frequency_score": 9,
+      "severity_score": 9,
+      "solvability_score": 7,
+      "willingness_to_pay": 5,
+      "example_quotes": [
+        "Corona Grad 160+ days unemployed looking for final advice?",
+        "Left Big 4 after exam failure now stuck with a 1 year gap and no offers"
+      ],
+      "potential_solution": "A job search platform with AI-powered matching",
+      "market_opportunity": "High",
+      "target_users": "Unemployed or underemployed young professionals in South Asia",
+      "final_score": 8.0,
+      "rank": 7,
+      "monetization_model": "Freemium / Subscription"
+    },
+    {
+      "problem_title": "College counselling stress",
+      "description": "Students face stress during college counselling due to lack of guidance on realistic college options and branch choices.",
+      "category": "Education & Career",
+      "affected_countries": [
+        "India"
+      ],
+      "frequency_score": 8,
+      "severity_score": 9,
+      "solvability_score": 8,
+      "willingness_to_pay": 6,
+      "example_quotes": [
+        "I was sitting with my rank card, staring at thousands of options across JoSAA, state counselling, and what not. I had no clue which colleges were actually realistic for me"
+      ],
+      "potential_solution": "A college counselling tool that provides personalized recommendations on colleges and branches based on student's rank and preferences.",
+      "market_opportunity": "Medium",
+      "target_users": "Students in India taking JEE and other competitive exams",
+      "final_score": 7.95,
+      "rank": 8,
+      "monetization_model": "Freemium / Subscription"
+    },
+    {
+      "problem_title": "Internship and experience gap",
+      "description": "Students struggle to find internships and gain practical experience, making it hard to get hired.",
+      "category": "Education & Career",
+      "affected_countries": [
+        "India"
+      ],
+      "frequency_score": 8,
+      "severity_score": 9,
+      "solvability_score": 8,
+      "willingness_to_pay": 6,
+      "example_quotes": [
+        "you need experience to get an internship | you apply everywhere | you get ghosted"
+      ],
+      "potential_solution": "A platform that connects students with early-stage founders on real projects, providing practical experience.",
+      "market_opportunity": "Medium",
+      "target_users": "Students in India and other South Asian countries",
+      "final_score": 7.95,
+      "rank": 9,
+      "monetization_model": "Freemium / Subscription"
+    },
+    {
+      "problem_title": "Job Search and Career Guidance",
+      "description": "Navigating job searches and career guidance for students and young professionals.",
+      "category": "Education & Career",
+      "affected_countries": [
+        "South Asia"
+      ],
+      "frequency_score": 8,
+      "severity_score": 7,
+      "solvability_score": 8,
+      "willingness_to_pay": 8,
+      "example_quotes": [
+        "Is perusing the Tech Industry for a job a good idea?"
+      ],
+      "potential_solution": "A platform offering job search tools, career guidance, and skill development resources.",
+      "market_opportunity": "High",
+      "target_users": "Students and young professionals in South Asia seeking job search and career guidance.",
+      "final_score": 7.75,
+      "rank": 10,
+      "monetization_model": "Freemium / Subscription"
+    }
+  ]
+}

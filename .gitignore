@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+data/raw_posts.json
+data/processed_data.json
+.venv/
+venv/
+env/

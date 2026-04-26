@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Youth Pain Points Extractor — Dashboard</title>
+    <meta name="description" content="Discover the top 10 problems faced by South Asian youth in Education & Career that can be solved by software and apps.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <!-- ═══ Background Glow ═══ -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="bg-glow bg-glow-3"></div>
+
+    <!-- ═══ Header ═══ -->
+    <header id="main-header">
+        <div class="header-content">
+            <div class="logo">
+                <span class="logo-icon">🔍</span>
+                <div>
+                    <h1>Youth Pain Points Extractor</h1>
+                    <p class="tagline">Education & Career insights from Reddit — South Asia</p>
+                </div>
+            </div>
+            <div class="header-actions">
+                <button id="btn-scan" class="btn btn-primary" onclick="triggerScan()">
+                    <span class="btn-icon">⚡</span>
+                    <span class="btn-text">Run Deep Search</span>
+                </button>
+                <button id="btn-download" class="btn btn-secondary" onclick="downloadCSV()">
+                    <span class="btn-icon">📄</span>
+                    <span class="btn-text">Download CSV</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ═══ Status Bar ═══ -->
+    <div id="status-bar" class="status-bar hidden">
+        <div class="status-content">
+            <div class="pulse-dot"></div>
+            <span id="status-message">Initializing...</span>
+        </div>
+    </div>
+
+    <!-- ═══ Stats Cards ═══ -->
+    <section id="stats-section" class="stats-section">
+        <div class="stat-card" id="stat-posts">
+            <div class="stat-icon">📊</div>
+            <div class="stat-value" id="stat-posts-value">—</div>
+            <div class="stat-label">Posts Analyzed</div>
+        </div>
+        <div class="stat-card" id="stat-painpoints">
+            <div class="stat-icon">🎯</div>
+            <div class="stat-value" id="stat-painpoints-value">—</div>
+            <div class="stat-label">Pain Points Found</div>
+        </div>
+        <div class="stat-card" id="stat-categories">
+            <div class="stat-icon">📚</div>
+            <div class="stat-value" id="stat-categories-value">—</div>
+            <div class="stat-label">Focus Categories</div>
+        </div>
+        <div class="stat-card" id="stat-lastrun">
+            <div class="stat-icon">🕐</div>
+            <div class="stat-value" id="stat-lastrun-value">—</div>
+            <div class="stat-label">Last Scan</div>
+        </div>
+    </section>
+
+    <!-- ═══ Filter Bar ═══ -->
+    <section class="filter-section">
+        <div class="filter-bar">
+            <button class="filter-btn active" data-filter="all" onclick="filterResults('all', this)">All</button>
+            <button class="filter-btn" data-filter="Education" onclick="filterResults('Education', this)">📚 Education</button>
+            <button class="filter-btn" data-filter="Career" onclick="filterResults('Career', this)">💼 Career</button>
+            <button class="filter-btn" data-filter="Education & Career" onclick="filterResults('Education & Career', this)">📚💼 Both</button>
+        </div>
+        <div class="filter-bar country-filter" id="country-filters">
+            <!-- Dynamically populated -->
+        </div>
+    </section>
+
+    <!-- ═══ Results Table ═══ -->
+    <section class="results-section">
+        <div class="section-header">
+            <h2>🏆 Top 10 Pain Points</h2>
+            <p class="section-subtitle">Ranked by Frequency, Severity, Solvability & Willingness to Pay</p>
+        </div>
+
+        <!-- Loading State -->
+        <div id="loading-state" class="loading-state">
+            <div class="loader"></div>
+            <p>Loading results...</p>
+        </div>
+
+        <!-- Empty State -->
+        <div id="empty-state" class="empty-state hidden">
+            <div class="empty-icon">🔍</div>
+            <h3>No Results Yet</h3>
+            <p>Click <strong>"Run Deep Search"</strong> to start scanning Reddit for youth pain points.</p>
+        </div>
+
+        <!-- Results Grid -->
+        <div id="results-grid" class="results-grid hidden">
+            <!-- Dynamically populated -->
+        </div>
+    </section>
+
+    <!-- ═══ Detail Modal ═══ -->
+    <div id="detail-modal" class="modal-overlay hidden" onclick="closeModal(event)">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <div id="modal-body">
+                <!-- Dynamically populated -->
+            </div>
+        </div>
+    </div>
+
+    <!-- ═══ Footer ═══ -->
+    <footer>
+        <p>Youth Pain Points Extractor • Built with Reddit API + Google Gemini AI</p>
+        <p class="footer-dim">Focused on Education & Career problems in India, Pakistan, Bangladesh, Sri Lanka & Nepal</p>
+    </footer>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
